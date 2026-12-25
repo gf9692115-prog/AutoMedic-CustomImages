@@ -2,6 +2,9 @@
 
 A lightweight Windows desktop utility that scans the screen for one or more target icons/buttons in order and automatically clicks them when matched.
 
+- **Online Visual User Guide**: https://gf9692115-prog.github.io/AutoMedic-CustomImages/
+- **Direct Download (Windows `.exe`)**: https://github.com/gf9692115-prog/AutoMedic-CustomImages/raw/main/AutoMedic_CustomImages.exe
+
 ## Features
 
 - **Multi-Image Rotation Scanning**: Add up to 64 custom target images and cycle through them in list order.
@@ -13,8 +16,8 @@ A lightweight Windows desktop utility that scans the screen for one or more targ
 
 ## Quick Start
 
-1. Download [`AutoMedic_CustomImages.exe`](./AutoMedic_CustomImages.exe).
-2. Run the executable.
+1. Read the [Visual User Guide](https://gf9692115-prog.github.io/AutoMedic-CustomImages/) (or open [`index.html`](./index.html)).
+2. Download [`AutoMedic_CustomImages.exe`](./AutoMedic_CustomImages.exe) and run it (recommended on the **base screen**).
 3. Click **Manage Images** to add images from files (`Add Images...`), capture a screen region (`Screen Snip...`), reorder, or reset to the default icon, then click **Save & Use**.
 4. Select your preferred **Match** threshold (default `50%`) and click **Start**.
 5. Switch to your target window during the 3-second countdown. Press **F8** or move the mouse to the top-left corner to stop.
@@ -34,6 +37,7 @@ This compiles `Program.cs` with `app.ico`, `app.manifest`, and `01_HandshakeIcon
 | File | Description |
 | --- | --- |
 | `AutoMedic_CustomImages.exe` | Pre-built standalone Windows executable (English UI) |
+| `index.html` | Standalone visual HTML User Guide (hosted on GitHub Pages) |
 | `Program.cs` | Complete C# WinForms source code |
 | `build.ps1` | PowerShell build script using .NET Framework `csc.exe` |
 | `app.ico` | Application icon |
